@@ -16,3 +16,8 @@ Given a number `n`, print FizzBuzz if divisible by both 3 and 5, Fizz if divisib
 Given three integers, print the greatest number.
 
 [View Python solution](greatest_of_three.py)
+
+## Question 4: Factorial
+Given a positive integer n, find its factorial.
+
+[View Python solution](factorial.py)
