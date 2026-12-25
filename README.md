@@ -11,3 +11,8 @@ Given a year `n`, check whether it is a leap year.
 Given a number `n`, print FizzBuzz if divisible by both 3 and 5, Fizz if divisible by 3, Buzz if divisible by 5, otherwise print the number.
 
 [View Python solution](fizz_buzz.py)
+
+## Question 3: Greatest of Three Numbers
+Given three integers, print the greatest number.
+
+[View Python solution](greatest_of_three.py)
