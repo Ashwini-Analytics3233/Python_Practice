@@ -21,3 +21,8 @@ Given three integers, print the greatest number.
 Given a positive integer n, find its factorial.
 
 [View Python solution](factorial.py)
+
+## Question 5: Inverted Triangle
+Given an integer n, print n rows of stars, starting with n stars and decreasing by one each row.
+
+[View Python solution](inverted_triangle.py)
