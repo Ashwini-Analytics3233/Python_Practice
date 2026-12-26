@@ -26,3 +26,9 @@ Given a positive integer n, find its factorial.
 Given an integer n, print n rows of stars, starting with n stars and decreasing by one each row.
 
 [View Python solution](inverted_triangle.py)
+
+## Question 6: Second Largest
+Given an array of integers, find the second largest distinct
+element. If it does not exist, return -1.
+
+[View Python solution](second_largest.py)
