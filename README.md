@@ -32,3 +32,9 @@ Given an array of integers, find the second largest distinct
 element. If it does not exist, return -1.
 
 [View Python solution](second_largest_number.py)
+
+## Question 7: Sum of Digits from 1 to N
+Given an integer `n`, find the total sum of all digits
+in every number from 1 to `n`, inclusive.
+
+[View Python solution](sum_of_digits_1_to_n.py)
