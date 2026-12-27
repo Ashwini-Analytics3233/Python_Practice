@@ -38,3 +38,10 @@ Given an integer `n`, find the total sum of all digits
 in every number from 1 to `n`, inclusive.
 
 [View Python solution](sum_of_digits_1_to_n.py)
+
+## Question 8: Fibonacci Series up to Nth Term
+Given an integer `n`, return the Fibonacci series from
+index 0 to index `n` (inclusive). Return each term
+modulo `10**9 + 7`.
+
+[View Python solution](fibonacci_series.py)
